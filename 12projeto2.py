@@ -15,6 +15,6 @@ while saldo > 0:
         print("Saldo insuficiente! Saque não efetuado.")
     else: 
         saldo -= saque 
-        print    (f"Saque efetuado! Novo saldo R${saldo:.2f}")
+        print    (f"Saque efetuado! Novo saldo R${saldo:.2f}") #determinar quantas casas decim
 
 print("Operação finalizada!")       
